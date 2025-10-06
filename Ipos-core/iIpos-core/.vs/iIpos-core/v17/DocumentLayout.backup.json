@@ -1,0 +1,826 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\IPOS\\Ipos-core\\iIpos-core\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\data\\tableinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\data\\tableinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\controllers\\tableinfoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\controllers\\tableinfoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\tableinfo\\tableinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\tableinfo\\tableinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\tableinfo\\tableinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\tableinfo\\tableinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\tableinfo\\itableinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\tableinfo\\itableinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\product\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\product\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251006041135_AddTokenTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:iIpos-core\\Migrations\\20251006041135_AddTokenTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\category\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\category\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\category\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\category\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\order\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\order\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\tableinfo\\createupdatetableinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\tableinfo\\createupdatetableinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\product\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\product\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\migrations\\20251001034936_startdatabase.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\migrations\\20251001034936_startdatabase.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\category\\createupdatecategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\category\\createupdatecategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\category\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\category\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\data\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\data\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\controllers\\branchescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\controllers\\branchescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\data\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\data\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\branch\\branchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\branch\\branchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\branch\\ibranchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\branch\\ibranchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\controllers\\storescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\controllers\\storescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\store\\storeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\store\\storeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\order\\orderresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\order\\orderresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\order\\createorderrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\order\\createorderrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\order\\updateorderstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\order\\updateorderstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\data\\store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\data\\store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\store\\storedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\store\\storedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\store\\istoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\store\\istoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\branch\\createupdatebranchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\branch\\createupdatebranchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\service\\order\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\service\\order\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\store\\createupdatestoredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\store\\createupdatestoredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\product\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\product\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\product\\createupdateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\product\\createupdateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\pagination\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\pagination\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\dto\\branch\\branchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\dto\\branch\\branchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\data\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\data\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\data\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\data\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251002091334_updatestorevsbranch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:iIpos-core\\Migrations\\20251002091334_updatestorevsbranch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\migrations\\20251001034936_startdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\migrations\\20251001034936_startdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Restuarant\\Manage tableAPI\\Manage table\\Data\\MyDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\migrations\\20251002092153_updatestorevsbranch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\migrations\\20251002092153_updatestorevsbranch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\migrations\\20251003041759_updateall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\migrations\\20251003041759_updateall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|d:\\ipos\\ipos-core\\iipos-core\\iipos-core\\migrations\\20251003022954_updatedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A78DD40-1FBE-45B1-BF8E-A7525F887440}|iIpos-core\\iIpos-core.csproj|solutionrelative:iipos-core\\migrations\\20251003022954_updatedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TableInfo.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\TableInfo.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Data\\TableInfo.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\TableInfo.cs",
+              "RelativeToolTip": "iIpos-core\\Data\\TableInfo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:31:53.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TableInfosController.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\TableInfosController.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Controllers\\TableInfosController.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\TableInfosController.cs",
+              "RelativeToolTip": "iIpos-core\\Controllers\\TableInfosController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:56:31.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TableInfoService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\TableInfo\\TableInfoService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\TableInfo\\TableInfoService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\TableInfo\\TableInfoService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\TableInfo\\TableInfoService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAASwB0AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:54:52.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TableInfoDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\TableInfo\\TableInfoDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\TableInfo\\TableInfoDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\TableInfo\\TableInfoDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\TableInfo\\TableInfoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:03:29.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITableInfoService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\TableInfo\\ITableInfoService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\TableInfo\\ITableInfoService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\TableInfo\\ITableInfoService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\TableInfo\\ITableInfoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:54:19.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Product\\IProductService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\Product\\IProductService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Product\\IProductService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\Product\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:16:08.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Category\\CategoryService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\Category\\CategoryService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Category\\CategoryService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\Category\\CategoryService.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAuwBIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:47:36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Category\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\Category\\ICategoryService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Category\\ICategoryService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\Category\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:47:04.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Order\\OrderService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\Order\\OrderService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Order\\OrderService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\Order\\OrderService.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAD4v6wAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:00:22.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateUpdateTableInfoDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\TableInfo\\CreateUpdateTableInfoDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\TableInfo\\CreateUpdateTableInfoDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\TableInfo\\CreateUpdateTableInfoDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\TableInfo\\CreateUpdateTableInfoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:03:59.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251006041135_AddTokenTable.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251006041135_AddTokenTable.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Migrations\\20251006041135_AddTokenTable.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251006041135_AddTokenTable.cs",
+              "RelativeToolTip": "iIpos-core\\Migrations\\20251006041135_AddTokenTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T04:11:35.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\Product.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Data\\Product.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\Product.cs",
+              "RelativeToolTip": "iIpos-core\\Data\\Product.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:31:18.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Product\\ProductService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\Product\\ProductService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Product\\ProductService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\Product\\ProductService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvzUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:17:25.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "iIpos-core\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:33:08.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "iIpos-core\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:02:52.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "iIpos-core\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:51:43.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateUpdateCategoryDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Category\\CreateUpdateCategoryDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Category\\CreateUpdateCategoryDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Category\\CreateUpdateCategoryDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Category\\CreateUpdateCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:02:27.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251001034936_startdatabase.Designer.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251001034936_startdatabase.Designer.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Migrations\\20251001034936_startdatabase.Designer.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251001034936_startdatabase.Designer.cs",
+              "RelativeToolTip": "iIpos-core\\Migrations\\20251001034936_startdatabase.Designer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T03:30:40.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Category\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Category\\CategoryDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Category\\CategoryDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Category\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:01:59.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\Category.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Data\\Category.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\Category.cs",
+              "RelativeToolTip": "iIpos-core\\Data\\Category.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:29:31.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\Branch.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Data\\Branch.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\Branch.cs",
+              "RelativeToolTip": "iIpos-core\\Data\\Branch.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:10:13.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BranchesController.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\BranchesController.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Controllers\\BranchesController.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\BranchesController.cs",
+              "RelativeToolTip": "iIpos-core\\Controllers\\BranchesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:39:11.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IBranchService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Branch\\IBranchService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\Branch\\IBranchService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Branch\\IBranchService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\Branch\\IBranchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:34:28.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BranchService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Branch\\BranchService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\Branch\\BranchService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Branch\\BranchService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\Branch\\BranchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:36:03.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderResultDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Order\\OrderResultDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Order\\OrderResultDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Order\\OrderResultDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Order\\OrderResultDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA5wBAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:06:27.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "StoreService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Store\\StoreService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\Store\\StoreService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Store\\StoreService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\Store\\StoreService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAswB0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:26:09.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StoresController.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\StoresController.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Controllers\\StoresController.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Controllers\\StoresController.cs",
+              "RelativeToolTip": "iIpos-core\\Controllers\\StoresController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAIwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:31:25.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Program.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Program.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Program.cs",
+              "RelativeToolTip": "iIpos-core\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwCwAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:45:09.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20251003041759_UpdateAll.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251003041759_UpdateAll.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Migrations\\20251003041759_UpdateAll.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251003041759_UpdateAll.cs",
+              "RelativeToolTip": "iIpos-core\\Migrations\\20251003041759_UpdateAll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:17:59.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20251003022954_updateData.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251003022954_updateData.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Migrations\\20251003022954_updateData.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251003022954_updateData.cs",
+              "RelativeToolTip": "iIpos-core\\Migrations\\20251003022954_updateData.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T02:29:54.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateOrderRequestDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Order\\CreateOrderRequestDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Order\\CreateOrderRequestDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Order\\CreateOrderRequestDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Order\\CreateOrderRequestDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:04:54.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateOrderStatusDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Order\\UpdateOrderStatusDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Order\\UpdateOrderStatusDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Order\\UpdateOrderStatusDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Order\\UpdateOrderStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:08:20.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\Order.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Data\\Order.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\Order.cs",
+              "RelativeToolTip": "iIpos-core\\Data\\Order.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:32:11.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Store.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\Store.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Data\\Store.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\Store.cs",
+              "RelativeToolTip": "iIpos-core\\Data\\Store.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:06:15.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "StoreDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Store\\StoreDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Store\\StoreDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Store\\StoreDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Store\\StoreDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:23:56.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CreateUpdateBranchDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Branch\\CreateUpdateBranchDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Branch\\CreateUpdateBranchDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Branch\\CreateUpdateBranchDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Branch\\CreateUpdateBranchDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:33:40.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IStoreService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Store\\IStoreService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\Store\\IStoreService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Store\\IStoreService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\Store\\IStoreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:25:27.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Order\\IOrderService.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Service\\Order\\IOrderService.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Service\\Order\\IOrderService.cs",
+              "RelativeToolTip": "iIpos-core\\Service\\Order\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:59:52.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CreateUpdateStoreDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Store\\CreateUpdateStoreDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Store\\CreateUpdateStoreDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Store\\CreateUpdateStoreDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Store\\CreateUpdateStoreDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:24:26.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Product\\ProductDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Product\\ProductDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Product\\ProductDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Product\\ProductDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:01:02.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CreateUpdateProductDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Product\\CreateUpdateProductDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Product\\CreateUpdateProductDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Product\\CreateUpdateProductDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Product\\CreateUpdateProductDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:01:26.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Pagination\\PagedResult.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Pagination\\PagedResult.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Pagination\\PagedResult.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Pagination\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T03:01:58.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "BranchDto.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Branch\\BranchDto.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Dto\\Branch\\BranchDto.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Dto\\Branch\\BranchDto.cs",
+              "RelativeToolTip": "iIpos-core\\Dto\\Branch\\BranchDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:33:15.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\OrderItem.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Data\\OrderItem.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\OrderItem.cs",
+              "RelativeToolTip": "iIpos-core\\Data\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:32:34.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MyDbContext.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\MyDbContext.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Data\\MyDbContext.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Data\\MyDbContext.cs",
+              "RelativeToolTip": "iIpos-core\\Data\\MyDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvxMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:17:00.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\appsettings.json",
+              "RelativeDocumentMoniker": "iIpos-core\\appsettings.json",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\appsettings.json",
+              "RelativeToolTip": "iIpos-core\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-01T03:19:02.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20251002092153_UpdateStoreVsBranch.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251002092153_UpdateStoreVsBranch.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Migrations\\20251002092153_UpdateStoreVsBranch.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251002092153_UpdateStoreVsBranch.cs",
+              "RelativeToolTip": "iIpos-core\\Migrations\\20251002092153_UpdateStoreVsBranch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:21:53.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20251002091334_updatestorevsbranch.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251002091334_updatestorevsbranch.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Migrations\\20251002091334_updatestorevsbranch.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251002091334_updatestorevsbranch.cs",
+              "RelativeToolTip": "iIpos-core\\Migrations\\20251002091334_updatestorevsbranch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:13:35.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20251001034936_startdatabase.cs",
+              "DocumentMoniker": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251001034936_startdatabase.cs",
+              "RelativeDocumentMoniker": "iIpos-core\\Migrations\\20251001034936_startdatabase.cs",
+              "ToolTip": "D:\\IPOS\\Ipos-core\\iIpos-core\\iIpos-core\\Migrations\\20251001034936_startdatabase.cs",
+              "RelativeToolTip": "iIpos-core\\Migrations\\20251001034936_startdatabase.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:28:37.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MyDbContext.cs",
+              "DocumentMoniker": "D:\\Restuarant\\Manage tableAPI\\Manage table\\Data\\MyDbContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Restuarant\\Manage tableAPI\\Manage table\\Data\\MyDbContext.cs",
+              "ToolTip": "D:\\Restuarant\\Manage tableAPI\\Manage table\\Data\\MyDbContext.cs",
+              "RelativeToolTip": "..\\..\\..\\Restuarant\\Manage tableAPI\\Manage table\\Data\\MyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:40:36.036Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
